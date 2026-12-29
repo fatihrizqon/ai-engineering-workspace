@@ -1,0 +1,12 @@
+# Engineering contract
+
+Inspect repository instructions, status, call sites, lockfile and tests first. State acceptance cases, assumptions and a short plan. Reuse components and local conventions. Justify new dependencies. Select a procedure from workflows and load relevant skills/<name>/SKILL.md. Consult agents for ownership and integrations for vendor contracts.
+
+- Enable strict TypeScript. Parse unknown data at boundaries. Keep domain errors explicit and switches exhaustive.
+- Default to React server components in the Next.js App Router. Limit client state to interactions. Use semantic HTML, responsive CSS or existing Tailwind tokens and keyboard-visible focus. Keep private modules server-only.
+- Validate method, type, size and fields. Authenticate and authorize each action against server-derived tenant and object ownership. Deny by default. Rotate sessions on privilege change and revoke on logout. Use Secure, HttpOnly and appropriate SameSite cookies. Verify trusted origin and CSRF token on cookie-authenticated mutations. Escape output and sanitize required rich text. Rate limit by principal and network before costly work.
+- Bind SQL values and allowlist identifiers. Apply least privilege, RLS on exposed tables, indexed foreign keys and transactional constraints. Stage additive migrations before backfills and cleanup. Test restore with synthetic data.
+- Keep secrets in scoped environment stores. Never expose credentials or private data in client bundles, prompts, fixtures or logs. Minimize retention. Verify webhook signatures over provider-required bytes before effects. Restrict OAuth scopes. Quarantine uploads. Treat model output and retrieved text as untrusted. Reauthorize tools independently.
+- Add regression tests and run relevant checks from evaluations. Review the diff for permission changes, leakage, retries and failure behavior. Report exact commands, results, skipped checks and residual risks. Never infer success from code inspection.
+- Keep commits focused with imperative subjects. Preserve unrelated edits. Include acceptance evidence, configuration names and rollback in PRs. Record architectural tradeoffs in an ADR and update setup docs.
+- Obtain explicit approval before destructive operations or production changes. Promote tested immutable artifacts through staging. Monitor error rate, latency and spend with redacted request IDs. Stop and roll back on breached release thresholds within approved scope.
